@@ -1,2 +1,7 @@
 # atelier-assets
-Asset host for Atelier by Jack Beatnic. Artwork, thumbnails, and metadata served via GitHub Pages.
+
+Public asset host for **Atelier** by Jack Beatnic.
+
+This repository stores artwork, thumbnails, and metadata published through Atelier Desk. Files are served by GitHub Pages.
+
+Site: https://jackbeatnic.github.io/atelier-assets/
